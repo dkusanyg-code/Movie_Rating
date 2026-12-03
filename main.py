@@ -14,7 +14,7 @@ set_site_information(
     description=["Rate movies by story, acting, visuals, sound, pacing, "
                 "and enjoyment, then keep a list of what is worth watching."],
     sources=["LLM helped write this code"],
-    planning=["CS1 Final Project 0.pdf", "CS1 Final Project 1.pdf","Claude_Conversation_Movie_Rater (1).pdf", "Movie_Rater_Conversation (1).pdf"],  # Copy of CS1 Final Project 0_ Pick a Problem.pdf, Copy of CS1 Final Project 1_ Design.pdf
+    planning=["CS1 Final Project 0.pdf", "CS1 Final Project 1.pdf","Claude_Conversation_Movie_Rater (1).pdf", "Movie_Rater_Conversation (1).pdf","Copy of CS1 Final Project 3_Feedback.pdf"],  # Copy of CS1 Final Project 0_ Pick a Problem.pdf, Copy of CS1 Final Project 1_ Design.pdf
     links=["https://github.com/dkusanyg-code/Movie_Rating"]      # https://dkusanyg-code.github.io/Movie_Rating/
 )
 

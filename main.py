@@ -11,11 +11,11 @@ from dataclasses import dataclass
 set_website_title("Movie Rater")
 set_site_information(
     author="Drew Keefe",
-    description="Rate movies by story, acting, visuals, sound, pacing, "
-                "and enjoyment, then keep a list of what is worth watching.",
+    description=["Rate movies by story, acting, visuals, sound, pacing, "
+                "and enjoyment, then keep a list of what is worth watching."],
     sources=["LLM helped write this code"],
-    planning=[],  # Copy of CS1 Final Project 0_ Pick a Problem.pdf, Copy of CS1 Final Project 1_ Design.pdf
-    links=[]      # https://dkusanyg-code.github.io/Movie_Rating/
+    planning=["CS1 Final Project 0.pdf", "CS1 Final Project 1.pdf"],  # Copy of CS1 Final Project 0_ Pick a Problem.pdf, Copy of CS1 Final Project 1_ Design.pdf
+    links=["https://github.com/dkusanyg-code/Movie_Rating"]      # https://dkusanyg-code.github.io/Movie_Rating/
 )
 
 # ---------- Theme (cinematic dark + warm gold) ----------

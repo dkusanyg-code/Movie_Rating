@@ -1,7 +1,7 @@
 """Movie Rater: a Drafter website for rating movies by category.
 
-[Video Demonstration
-]([url](https://1drv.ms/v/c/1751fe1038f7b69e/IQB2yGLBvL7bRrd1LQ3I8KCrAdCSp7o5e810WrpP9OnZUnc?e=Bpjzzj))
+Video Demonstration: 
+https://1drv.ms/v/c/1751fe1038f7b69e/IQB2yGLBvL7bRrd1LQ3I8KCrAdCSp7o5e810WrpP9OnZUnc
 
 The user scores a movie from 1 to 10 in six categories. The site averages
 the scores, gives a verdict, and keeps a list of every movie rated.
